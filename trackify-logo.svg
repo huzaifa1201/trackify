@@ -1,0 +1,23 @@
+<svg width="100" height="100" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="logoGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#6b7280;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#374151;stop-opacity:1" />
+    </radialGradient>
+  </defs>
+  
+  <!-- Background Circle -->
+  <circle cx="50" cy="50" r="48" fill="url(#logoGradient)" stroke="#10b981" stroke-width="2"/>
+  
+  <!-- Dollar Sign -->
+  <text x="35" y="45" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#10b981">$</text>
+  
+  <!-- Arrow Path -->
+  <path d="M25 65 L40 50 L55 60 L75 35" stroke="#10b981" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- Arrow Head -->
+  <path d="M70 30 L75 35 L70 40" stroke="#10b981" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- Additional Arrow Lines for Effect -->
+  <path d="M20 70 L35 55 L50 65 L70 40" stroke="#10b981" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
+</svg>
